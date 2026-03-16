@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Dice Roll Simulator</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+
+  <body class="flex flex-col items-center min-h-screen py-10 bg-white">
+    <h1 class="text-4xl font-bold mb-8">Dice Roll Simulator</h1>
+    <h1 id="dice" class="text-[120px] leading-none transition-transform duration-500">⚀</h1>
+    <button onclick="rollDice()" class="bg-[#52a6c4] text-white px-8 py-3 rounded-lg mt-6 text-lg hover:bg-[#438ba6] transition-colors">
+      Roll Dice
+    </button> 
+    <div id="history" class="mt-10 w-full max-w-[400px] flex flex-col gap-3"></div>
+    <template id="box-template">
+      <div class="flex justify-between items-center bg-[#f4f4f4] border border-gray-200 rounded-md px-4 py-3 shadow-sm">
+        <span class="roll-text text-xl text-gray-800"></span>
+        <span class="dice-icon text-4xl text-black leading-none"></span>
+      </div>
+    </template>
+    <script src="script.js"></script>
+  </body>
+</html>
